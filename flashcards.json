@@ -1,0 +1,3002 @@
+[
+ {
+  "chapter": 1,
+  "front": "What comes first in the unstable poisoned patient?",
+  "back": "Airway, breathing, circulation, glucose, temperature and exposure, before identifying the toxin.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Which bedside monitor shows hypoventilation despite supplemental oxygen?",
+  "back": "Continuous waveform capnography.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Adult dextrose dose for hypoglycemia with altered mental status?",
+  "back": "25 grams intravenously.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Which concentration is obtained in every intentional ingestion?",
+  "back": "Serum acetaminophen.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "How is the anion gap calculated?",
+  "back": "Sodium minus (chloride plus bicarbonate).",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Usual adult dose of activated charcoal?",
+  "back": "50 grams, or about 1 gram per kg.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Classic time window for activated charcoal?",
+  "back": "Within 1 to 2 hours of ingestion, later for some extended-release or gut-slowing drugs.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Which substances does charcoal bind poorly?",
+  "back": "Lithium, metals such as iron, alcohols and most electrolytes.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "US Poison Help telephone number?",
+  "back": "1-800-222-1222.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "QRS threshold for seizure risk after tricyclic ingestion?",
+  "back": "Longer than 100 milliseconds.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "QRS threshold for ventricular dysrhythmia risk after tricyclics?",
+  "back": "Longer than 160 milliseconds.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Why is flumazenil rarely used in unknown overdose?",
+  "back": "It can precipitate seizures with chronic benzodiazepine use or proconvulsant coingestion.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Typical duration of action of naloxone?",
+  "back": "About 30 to 90 minutes, shorter than methadone.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Acetaminophen dose per kg that warrants concern in an acute ingestion?",
+  "back": "About 150 mg per kg.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "Target pH of urine for alkalinization in salicylate poisoning?",
+  "back": "7.5 or higher, with potassium repletion.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 1,
+  "front": "What must be assessed when a poisoned patient refuses care?",
+  "back": "Decision-making capacity for that specific decision.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Key skin finding separating sympathomimetic from anticholinergic toxicity?",
+  "back": "Sympathomimetic patients sweat; anticholinergic patients are dry.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Classic anticholinergic features?",
+  "back": "Delirium, mydriasis, dry flushed skin, tachycardia, urinary retention, quiet bowel.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Adult physostigmine dose?",
+  "back": "0.5 to 2 mg by slow infusion over at least 5 minutes.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "When is physostigmine generally avoided?",
+  "back": "Wide QRS, conduction delay or possible tricyclic antidepressant ingestion.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Endpoint of atropine titration in organophosphate poisoning?",
+  "back": "Drying of bronchial secretions and adequate ventilation.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Initial adult atropine dose for cholinergic toxicity?",
+  "back": "1 to 2 mg intravenously, doubled every 5 minutes.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Role of pralidoxime?",
+  "back": "Reactivates acetylcholinesterase in organophosphate poisoning before aging.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Why avoid succinylcholine in organophosphate poisoning?",
+  "back": "Cholinesterase inhibition can greatly prolong paralysis.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "What are the killer Bs?",
+  "back": "Bronchorrhea, bronchospasm and bradycardia.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Core findings of serotonin toxicity?",
+  "back": "Mental change, autonomic excess, clonus and hyperreflexia, worse in the legs.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Cyproheptadine starting dose for serotonin toxicity?",
+  "back": "12 mg orally, then 2 mg every 2 hours while symptoms persist.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "How does neuroleptic malignant syndrome differ from serotonin toxicity?",
+  "back": "Slower onset, lead-pipe rigidity, reduced reflexes, little clonus.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Dantrolene dose for malignant hyperthermia?",
+  "back": "2.5 mg per kg intravenously, repeated as needed.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "First treatment for severe stimulant hyperthermia?",
+  "back": "Rapid physical cooling and benzodiazepines; antipyretics do not work.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Typical onset of delirium tremens after last drink?",
+  "back": "About 48 to 96 hours.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 2,
+  "front": "Clonidine toxicity resembles what toxidrome?",
+  "back": "Opioid: small pupils, drowsiness, bradycardia and hypotension.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "What does a small volume of distribution imply for dialysis?",
+  "back": "Drug stays in plasma and is more removable.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Three properties favoring dialyzability?",
+  "back": "Low molecular weight, low protein binding, small volume of distribution.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Why does acidemia worsen salicylate toxicity?",
+  "back": "More nonionized salicylate enters the brain.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Toxic metabolite of acetaminophen?",
+  "back": "NAPQI, mainly formed by CYP2E1.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Toxic metabolite of methanol?",
+  "back": "Formic acid.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "How does fomepizole work?",
+  "back": "It blocks alcohol dehydrogenase.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Typical ethanol elimination rate?",
+  "back": "About 15 to 20 mg per dL per hour.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Fraction of drug eliminated after 4 half-lives?",
+  "back": "About 94 percent.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Name two drugs that benefit from multiple-dose charcoal.",
+  "back": "Carbamazepine, theophylline, phenobarbital, dapsone or quinine.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Why can codeine cause toxicity at usual doses?",
+  "back": "CYP2D6 ultrarapid metabolism produces more morphine.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "What happens to clozapine after smoking cessation?",
+  "back": "Levels rise as CYP1A2 induction wears off.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "When is digoxin concentration most accurate?",
+  "back": "At least 6 hours after the last dose.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Why repeat lithium after dialysis?",
+  "back": "Rebound occurs as lithium leaves cells.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Earliest time to plot acetaminophen on the nomogram?",
+  "back": "4 hours after a single acute ingestion.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Why can a normal total phenytoin level mislead?",
+  "back": "Low albumin raises the free active fraction.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 3,
+  "front": "Affinity of carbon monoxide for hemoglobin versus oxygen?",
+  "back": "About 200 to 250 times greater.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Albumin correction of the anion gap?",
+  "back": "Add about 2.5 for each 1 g per dL albumin below 4.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Winter's formula?",
+  "back": "Expected PaCO2 = 1.5 x bicarbonate + 8, plus or minus 2.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Calculated serum osmolality formula?",
+  "back": "2 x Na + glucose/18 + BUN/2.8 + ethanol/4.6.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Does a normal osmolar gap exclude toxic alcohol poisoning?",
+  "back": "No, especially late after metabolism.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Alcohol causing osmolar gap and ketosis without major acidosis?",
+  "back": "Isopropanol.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "R wave size in aVR suggesting sodium channel blockade?",
+  "back": "3 mm or more.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Treatment for QRS widening from sodium channel blockade?",
+  "back": "Sodium bicarbonate boluses.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Hyperglycemia with bradycardia and hypotension suggests?",
+  "back": "Calcium channel blocker poisoning.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Potassium level indicating digoxin antibody in acute poisoning?",
+  "back": "Above 5 mEq per liter.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Which opioids do routine opiate screens commonly miss?",
+  "back": "Fentanyl, methadone, buprenorphine and often tramadol and oxycodone.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "What can falsely raise point-of-care lactate in ethylene glycol poisoning?",
+  "back": "Glycolic acid.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Pulse oximetry limitation in carbon monoxide poisoning?",
+  "back": "Reads falsely high; use co-oximetry.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Why is a high total digoxin level misleading after antibody therapy?",
+  "back": "It includes antibody-bound drug.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Why may early warfarin ingestion show a normal INR?",
+  "back": "Existing clotting factors must first be consumed.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Most sensitive imaging for swallowed drug packets?",
+  "back": "Low-dose abdominal CT.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 4,
+  "front": "Which drug commonly causes a false-positive tricyclic screen?",
+  "back": "Diphenhydramine, quetiapine or carbamazepine.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 5,
+  "front": "Main indications for intubation in poisoning?",
+  "back": "Failed airway protection, oxygenation or ventilation, or expected deterioration.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Position for obtunded, breathing patient without spinal concern?",
+  "back": "Left lateral position.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Rocuronium dose for rapid sequence intubation?",
+  "back": "About 1.2 mg per kg.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Succinylcholine dose?",
+  "back": "About 1.5 mg per kg.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Expected potassium rise with succinylcholine in normal muscle?",
+  "back": "About 0.5 mEq per liter.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Induction drug that depresses the heart in cardiotoxic shock?",
+  "back": "Propofol.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Etomidate induction dose?",
+  "back": "About 0.3 mg per kg.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Best confirmation of tracheal intubation?",
+  "back": "Sustained end-tidal carbon dioxide waveform.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Endotracheal cuff pressure target?",
+  "back": "20 to 30 cm of water.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Ventilator priority in salicylate poisoning?",
+  "back": "Match or exceed the preintubation minute ventilation.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Oxygen target in paraquat poisoning?",
+  "back": "Modest, about 88 to 92 percent.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Cricothyrotomy technique of choice in adults?",
+  "back": "Scalpel-bougie-tube.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Surgical airway preference in young children?",
+  "back": "Needle cricothyrotomy.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Why keep sedation running with long-acting paralysis?",
+  "back": "To prevent awareness; consider EEG for seizures.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Tube position before giving charcoal?",
+  "back": "Confirm gastric tube position by radiograph.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 5,
+  "front": "Plateau pressure limit?",
+  "back": "Below 30 cm of water.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Catheter property with greatest effect on flow?",
+  "back": "Radius, to the fourth power.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Fastest access for volume?",
+  "back": "Short, wide peripheral catheters.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Preferred rescue access when veins fail in an unstable patient?",
+  "back": "Intraosseous.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Proximal tibial intraosseous landmark?",
+  "back": "About 2 cm below and 1 to 2 cm medial to the tibial tuberosity.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Lidocaine for painful intraosseous infusion in adults?",
+  "back": "About 40 mg of 2 percent preservative-free lidocaine.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Step before dilating a central line?",
+  "back": "Confirm the wire is inside the vein by ultrasound.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Action if the carotid has been dilated and cannulated?",
+  "back": "Leave catheter in place and call vascular surgery.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Arterial transducer reference level?",
+  "back": "Phlebostatic axis: 4th intercostal space at midaxillary line.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Error per 10 cm of transducer height?",
+  "back": "About 7.5 mm Hg.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Common mean arterial pressure target?",
+  "back": "At least 65 mm Hg.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Usual high-dose insulin start?",
+  "back": "1 unit per kg bolus, then 1 unit per kg per hour.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Antidote for vasopressor extravasation?",
+  "back": "Phentolamine infiltrated locally.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Which drugs precipitate with calcium salts?",
+  "back": "Sodium bicarbonate.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Positive passive leg raise result?",
+  "back": "Stroke volume rises about 10 percent or more.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Vasoplegic shock on echocardiography?",
+  "back": "Vigorous or preserved contraction with low pressure.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 6,
+  "front": "Glucagon dose used for beta blocker toxicity in adults?",
+  "back": "3 to 5 mg intravenously, then infusion.",
+  "domain": "procedures"
+ },
+ {
+  "chapter": 7,
+  "front": "US acetaminophen treatment line value at 4 hours after a single ingestion?",
+  "back": "150 mcg per mL, falling with a 4-hour half-life.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "Value of the US treatment line at 8 hours and at 12 hours?",
+  "back": "75 mcg per mL at 8 hours and about 37.5 mcg per mL at 12 hours.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "Latest time after ingestion to start acetylcysteine before protection begins to fall?",
+  "back": "Within 8 hours; give the loading dose at once if later or if results will be delayed.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "Why can a patient with serious acetaminophen poisoning look well on day one?",
+  "back": "There is no toxidrome, and liver tests are usually normal in the first 24 hours.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "Which liver zone is injured most by acetaminophen, and why?",
+  "back": "Zone 3, around the central veins, with high CYP2E1 activity and low oxygen tension.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "Glutathione level at which free NAPQI begins binding cell proteins?",
+  "back": "About 30 percent of normal stores.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "Three-bag intravenous acetylcysteine regimen?",
+  "back": "150 mg per kg over 1 hour, 50 mg per kg over 4 hours, then 100 mg per kg over 16 hours.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "Oral acetylcysteine loading and maintenance doses?",
+  "back": "140 mg per kg, then 70 mg per kg every 4 hours.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "Management of urticaria during an acetylcysteine loading dose?",
+  "back": "Pause, give an antihistamine and restart at a slower rate.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "When is repeated supratherapeutic acetaminophen ingestion treated?",
+  "back": "Concentration of 20 mcg per mL or higher, or AST or ALT above normal.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "Extended-release product with a 4-hour value below the line but 10 mcg per mL or more?",
+  "back": "Repeat the concentration 4 to 6 hours later and treat if any point reaches the line.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "Criteria for stopping acetylcysteine?",
+  "back": "Level below 10, INR below 2.0, ALT and AST normal or down 25 to 50 percent from peak, clinically well.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "Adjunct that blocks CYP2E1 in massive acetaminophen ingestion?",
+  "back": "Fomepizole, on toxicology advice; it does not replace acetylcysteine.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "EXTRIP acetaminophen concentration for dialysis when acetylcysteine has not been given?",
+  "back": "Above 1,000 mcg per mL, or above 700 with altered mental status, acidosis or raised lactate.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "King's College pH criterion for acetaminophen liver failure?",
+  "back": "Arterial pH below 7.30 after adequate fluid resuscitation.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 7,
+  "front": "King's College combined criteria besides pH?",
+  "back": "INR above 6.5, creatinine above 3.4 mg per dL and grade III or IV encephalopathy, all three.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Amount of aspirin equivalent in 5 mL of oil of wintergreen?",
+  "back": "Roughly 7 grams, which can kill a small child.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Classic early blood gas in adult salicylate poisoning?",
+  "back": "Respiratory alkalosis with a high anion gap metabolic acidosis.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Approximate acute aspirin dose per kg considered potentially toxic, and severe?",
+  "back": "About 150 mg per kg or more is toxic; 300 mg per kg or more suggests severe poisoning.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "How does chronic salicylate toxicity typically present in older adults?",
+  "back": "Confusion, fever, breathlessness or acidosis, often mistaken for sepsis or pneumonia.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "How often should salicylate levels be repeated early in significant poisoning?",
+  "back": "Every 2 hours until clearly falling and the patient is improving.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Why is the Done nomogram not used for salicylate?",
+  "back": "A single level does not reliably predict severity; judge the patient and the trend.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Why can a salicylate patient have a falsely low anion gap?",
+  "back": "Some analyzers read salicylate as chloride.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Sodium bicarbonate bolus and infusion for salicylate alkalinization?",
+  "back": "1 to 2 mmol per kg bolus, then 150 mmol per liter in 5 percent dextrose at 1.5 to 2 times maintenance.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Why must potassium be replaced during urine alkalinization?",
+  "back": "Low potassium makes the kidney exchange hydrogen ions for it, keeping urine acidic.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Why is acetazolamide avoided in salicylate poisoning?",
+  "back": "It acidifies the blood and drives salicylate into the brain.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Why give dextrose for confusion in salicylate poisoning despite normal blood glucose?",
+  "back": "Brain glucose can be low because uncoupling raises glucose use.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Salicylate level thresholds where EXTRIP recommends extracorporeal treatment?",
+  "back": "Above 100 mg per dL, or above 90 mg per dL with impaired kidney function.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Clinical findings that indicate dialysis in salicylate poisoning at any level?",
+  "back": "Altered mental status, new hypoxemia needing oxygen, or failure of standard therapy.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Which NSAID is particularly likely to cause seizures in overdose?",
+  "back": "Mefenamic acid.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Why does hemodialysis remove little NSAID?",
+  "back": "NSAIDs are highly protein bound.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 8,
+  "front": "Fetal concern with NSAID use after about 20 weeks of pregnancy?",
+  "back": "Reduced fetal kidney function; later, premature closure of the ductus arteriosus.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Which adulterants in illicit opioids act on alpha-2 receptors and do not reverse with naloxone?",
+  "back": "Xylazine and medetomidine; they deepen sedation and slow the heart.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Most reliable bedside sign of dangerous opioid effect?",
+  "back": "Depressed breathing: rate below 12 per minute, shallow breaths or rising end-tidal carbon dioxide.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Why can supplemental oxygen mislead in opioid toxicity?",
+  "back": "Saturation stays high while carbon dioxide accumulates; capnography is the better monitor.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Which opioids may present without miosis?",
+  "back": "Meperidine and tramadol; hypoxia, antimuscarinic co-ingestants and mixed poisoning can also prevent small pupils.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Starting IV naloxone dose in a likely opioid-dependent patient with a pulse?",
+  "back": "0.04 mg, repeated every 2 to 3 minutes with stepwise increases until breathing is adequate.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Therapeutic goal of naloxone in a patient with a pulse?",
+  "back": "Adequate breathing and falling carbon dioxide, not full wakefulness.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Pediatric naloxone dose for suspected opioid toxicity?",
+  "back": "0.1 mg per kg, up to 2 mg, repeated as needed.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Why is naloxone generally avoided in newborns of opioid-dependent mothers?",
+  "back": "It can cause seizures; support ventilation instead.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "How is a naloxone infusion rate usually set?",
+  "back": "About two thirds of the effective reversal dose per hour, titrated to breathing and withdrawal.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Two cardiac toxicities of massive loperamide ingestion?",
+  "back": "QRS widening and QT prolongation with ventricular arrhythmias.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Which opioid overdoses are linked to seizures?",
+  "back": "Tramadol and meperidine; tramadol seizures are treated with benzodiazepines.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Why observe a child who swallowed any buprenorphine, even if well?",
+  "back": "Delayed, prolonged respiratory depression can occur; observe commonly for 24 hours.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Treatment of noncardiogenic pulmonary edema after opioid reversal?",
+  "back": "Oxygen, noninvasive ventilation or intubation with lung protection; diuretics are not routinely helpful.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Why is endoscopic removal avoided in an opioid-toxic body packer?",
+  "back": "It risks rupturing packets; use a naloxone infusion and involve surgery and toxicology.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "Withdrawal score commonly used to time emergency department buprenorphine start?",
+  "back": "Clinical Opiate Withdrawal Scale of 8 or more with objective signs.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 9,
+  "front": "How should fentanyl powder on a rescuer's skin be handled?",
+  "back": "Wash with water and avoid alcohol gel; brief skin contact does not cause poisoning.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "How do benzodiazepines act on the GABA-A receptor?",
+  "back": "They increase the frequency of chloride channel opening when GABA is present.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "How do barbiturates differ from benzodiazepines at the GABA-A channel?",
+  "back": "They prolong opening and at high doses open it without GABA, so there is no protective ceiling.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Which benzodiazepines are metabolized by glucuronidation?",
+  "back": "Lorazepam, temazepam and oxazepam.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Why can diazepam sedation last days in older adults?",
+  "back": "It forms long-lived active metabolites.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Why can a negative urine benzodiazepine screen mislead?",
+  "back": "Many assays miss lorazepam, clonazepam and designer agents such as bromazolam.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Acidosis from prolonged high-dose IV lorazepam infusion is caused by what?",
+  "back": "The propylene glycol solvent: anion gap acidosis, lactate rise, hyperosmolality and kidney injury.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Main hazard of flumazenil?",
+  "back": "Seizures and withdrawal in chronic benzodiazepine users or with proconvulsant co-ingestants.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Typical adult starting dose of flumazenil when indicated?",
+  "back": "0.2 mg IV over 15 seconds for procedural reversal.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Can brain death be diagnosed during deep barbiturate poisoning?",
+  "back": "No, not while significant sedative drug remains.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Which enhanced elimination options apply to phenobarbital?",
+  "back": "Multiple-dose activated charcoal with a protected airway, and hemodialysis for severe cases.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Which muscle relaxant accumulates in kidney disease and can cause prolonged deep coma?",
+  "back": "Baclofen, a GABA-B agonist cleared by the kidneys.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Which muscle relaxant behaves like clonidine in overdose?",
+  "back": "Tizanidine, causing slow heart rate and low blood pressure.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Name the two main GHB precursors.",
+  "back": "Gamma-butyrolactone and 1,4-butanediol.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Classic time course of GHB coma?",
+  "back": "Onset within 15 to 60 minutes and often abrupt recovery within 2 to 6 hours.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "Do naloxone or flumazenil reverse GHB toxicity?",
+  "back": "No; treatment is airway support and monitoring.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 10,
+  "front": "How does GHB withdrawal compare with alcohol withdrawal?",
+  "back": "Similar features but faster onset; it may need very large benzodiazepine doses, baclofen or barbiturates.",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Usual onset of alcohol withdrawal after last drink",
+  "back": "6 to 24 hours",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Peak window for alcohol withdrawal seizures",
+  "back": "6 to 48 hours after the last drink",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Usual onset of delirium tremens",
+  "back": "48 to 96 hours after the last drink",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Feature separating alcoholic hallucinosis from delirium tremens",
+  "back": "Orientation and attention are preserved in hallucinosis",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Strongest predictor of complicated withdrawal",
+  "back": "Prior withdrawal seizure or delirium tremens",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "PAWSS score indicating high risk",
+  "back": "4 or more (maximum 10)",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Maximum CIWA-Ar score",
+  "back": "67",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Limitation of CIWA-Ar",
+  "back": "Needs a communicative patient; unreliable in intubation or delirium from other causes",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Preferred benzodiazepine in advanced liver disease",
+  "back": "Lorazepam (or oral oxazepam), no active metabolites",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Why diazepam suits rapid titration",
+  "back": "Peak effect in about 5 minutes and long-acting active metabolite",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Common initial phenobarbital load for withdrawal",
+  "back": "10 mg/kg ideal body weight IV over about 30 minutes",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Treatment dose of thiamine for suspected Wernicke encephalopathy",
+  "back": "500 mg IV three times daily for 2 to 3 days",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Toxicity of high-dose lorazepam infusion",
+  "back": "Propylene glycol: hyperosmolality, lactic acidosis, kidney injury",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Do phenytoin or fosphenytoin treat alcohol withdrawal seizures?",
+  "back": "No",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Definitive treatment of intrathecal baclofen withdrawal",
+  "back": "Restore intrathecal baclofen delivery urgently",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 11,
+  "front": "Useful drug added for GHB withdrawal",
+  "back": "Baclofen (GABA-B agonist), with early phenobarbital if refractory",
+  "domain": "analgesics_sedatives"
+ },
+ {
+  "chapter": 12,
+  "front": "TCA QRS duration linked to seizures",
+  "back": "Above 100 ms",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "TCA QRS duration linked to ventricular dysrhythmia",
+  "back": "Above 160 ms",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "aVR finding predicting TCA toxicity",
+  "back": "Terminal R wave of 3 mm or more, or R/S ratio above 0.7",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "First-line treatment for TCA wide QRS or hypotension",
+  "back": "Sodium bicarbonate 1 to 2 mEq/kg IV boluses",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "Target serum pH during alkalinization",
+  "back": "7.45 to 7.55",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "Second-line antiarrhythmic in TCA poisoning",
+  "back": "Lidocaine 1 to 1.5 mg/kg",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "Antiarrhythmics to avoid in TCA poisoning",
+  "back": "Class IA and IC drugs",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "Antidote to avoid in TCA poisoning despite anticholinergic signs",
+  "back": "Physostigmine",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "SSRIs with important QT prolongation in overdose",
+  "back": "Citalopram and escitalopram",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "Key delayed risk of extended-release bupropion",
+  "back": "Seizures many hours after ingestion; observe about 24 hours",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "Why bicarbonate often fails for bupropion QRS widening",
+  "back": "Mechanism is mainly cardiac gap junction inhibition",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "Minimum observation for significant MAOI overdose",
+  "back": "24 hours in a monitored bed",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "Drug for MAOI-tyramine hypertensive crisis",
+  "back": "Phentolamine 1 to 5 mg IV, or a titratable nicardipine or clevidipine infusion",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "Key neuromuscular signs of serotonin syndrome",
+  "back": "Clonus and hyperreflexia, often greater in the legs",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "Adult cyproheptadine initial dose",
+  "back": "12 mg orally or by tube, then 2 mg every 2 hours while symptomatic",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 12,
+  "front": "Washout needed after fluoxetine before an MAOI",
+  "back": "About 5 weeks",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Preferred vasopressor for antipsychotic hypotension",
+  "back": "Norepinephrine (phenylephrine alternative)",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Treatment of acute dystonia",
+  "back": "Diphenhydramine 25 to 50 mg or benztropine 1 to 2 mg, then oral therapy 2 to 3 days",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Restless inability to sit still on an antipsychotic",
+  "back": "Akathisia",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Clozapine complication with early tachycardia and fever",
+  "back": "Myocarditis, usually in the first 2 months",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Life-threatening clozapine bowel effect",
+  "back": "Severe constipation, ileus and ischemia",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Usual maintenance lithium concentration",
+  "back": "0.6 to 1.2 mEq/L",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Drug classes that raise lithium levels",
+  "back": "Thiazides, NSAIDs, ACE inhibitors, angiotensin receptor blockers",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Does activated charcoal bind lithium?",
+  "back": "No",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Lithium dialysis recommendation with kidney impairment",
+  "back": "Level above 4.0 mEq/L",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Lithium dialysis at any level",
+  "back": "Decreased consciousness, seizures or life-threatening dysrhythmia",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Persistent neurologic injury after lithium toxicity",
+  "back": "SILENT (irreversible lithium-effectuated neurotoxicity)",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Why repeat lithium levels after dialysis",
+  "back": "Rebound from tissue redistribution",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Four cardinal features of NMS",
+  "back": "Altered mental status, rigidity, hyperthermia, autonomic instability",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Dopamine agonist used for NMS",
+  "back": "Bromocriptine, 2.5 mg every 6 to 8 hours, titrated",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Initial dantrolene dose for malignant hyperthermia",
+  "back": "2.5 mg/kg IV, repeated as needed",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 13,
+  "front": "Fastest cooling method for severe hyperthermia",
+  "back": "Ice water immersion with core temperature monitoring",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "When to order a free phenytoin level",
+  "back": "Low albumin, kidney failure, pregnancy, old age or displacing drugs",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Earliest sign of phenytoin toxicity",
+  "back": "Nystagmus",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Maximum IV phenytoin rate in adults",
+  "back": "50 mg per minute",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Antidote for valproate hyperammonemia",
+  "back": "Levocarnitine 100 mg/kg IV load (max 6 g), then 15 mg/kg every 4 hours",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Valproate level for recommended dialysis",
+  "back": "Above 1,300 mcg/mL, or cerebral edema or shock",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Antibiotics that sharply lower valproate levels",
+  "back": "Carbapenems such as meropenem",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Why carbamazepine levels may rebound",
+  "back": "Erratic absorption and resolving anticholinergic ileus",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Acid-base effect of topiramate",
+  "back": "Non-anion gap (hyperchloremic) metabolic acidosis",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "ECG hazard of lacosamide",
+  "back": "PR prolongation and atrioventricular block",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Are gabapentin and pregabalin dialyzable?",
+  "back": "Yes, renally cleared and removed well by hemodialysis",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Treatment of diphenhydramine QRS widening",
+  "back": "Sodium bicarbonate 1 to 2 mEq/kg",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Antihistamine associated with rhabdomyolysis",
+  "back": "Doxylamine",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Feature separating anticholinergic from sympathomimetic toxicity",
+  "back": "Dry skin and quiet bowel rather than sweating",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Initial adult physostigmine dose",
+  "back": "0.5 to 1 mg IV slowly over about 5 minutes",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Contraindications to physostigmine",
+  "back": "Wide QRS or PR, heart block, bradycardia, TCA poisoning",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 14,
+  "front": "Antidote for physostigmine cholinergic excess",
+  "back": "Atropine",
+  "domain": "psychotropics"
+ },
+ {
+  "chapter": 15,
+  "front": "Beta blocker causing QRS widening and seizures",
+  "back": "Propranolol",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Beta blocker causing QT prolongation and torsades",
+  "back": "Sotalol",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Dialyzable beta blockers",
+  "back": "Atenolol and sotalol (also nadolol)",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Typical hemodynamics of amlodipine overdose",
+  "back": "Vasodilatory shock with normal or fast heart rate",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Glucose pattern suggesting severe CCB poisoning",
+  "back": "Hyperglycemia",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Initial adult calcium chloride dose",
+  "back": "1 to 2 g (10 to 20 mL of 10 percent), preferably central",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Glucagon bolus in beta blocker poisoning",
+  "back": "3 to 10 mg IV, then 3 to 5 mg per hour if effective",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Common adverse effect of glucagon bolus",
+  "back": "Vomiting",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "High-dose insulin starting regimen",
+  "back": "1 unit/kg bolus, then 1 unit/kg per hour with dextrose",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Potassium target during high-dose insulin",
+  "back": "About 2.8 to 3.2 mEq/L",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Onset of high-dose insulin effect",
+  "back": "About 15 to 60 minutes",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Observation for sustained-release CCB ingestion",
+  "back": "About 24 hours",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Vasopressor first choice for CCB vasodilatory shock",
+  "back": "Norepinephrine",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Rescue for refractory reversible cardiotoxic shock",
+  "back": "Venoarterial ECMO, ideally before arrest",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 15,
+  "front": "Dose of lipid emulsion 20 percent",
+  "back": "1.5 mL/kg bolus, then 0.25 mL/kg per minute",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "What is the mechanism of cardiac glycoside toxicity?",
+  "back": "Inhibition of the Na+/K+ ATPase raises intracellular sodium then calcium, causing ectopy and slowed AV conduction through increased vagal tone.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "How does acute versus chronic digoxin toxicity differ in potassium?",
+  "back": "Acute poisoning raises potassium (above 5.0 mEq/L marks severe toxicity); chronic toxicity usually has normal or low potassium.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "Why is hemodialysis ineffective for digoxin?",
+  "back": "Digoxin has a large volume of distribution, 5 to 7 L/kg, so most drug sits in tissue rather than blood.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "When should a digoxin level be drawn after an acute ingestion?",
+  "back": "At least 6 hours after ingestion, once distribution into tissue has reached equilibrium.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "How much digoxin does one vial of digoxin immune Fab bind?",
+  "back": "One 40 mg vial binds about 0.5 mg of digoxin.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "Formula for Fab vials from the ingested dose?",
+  "back": "Milligrams ingested times 0.8 bioavailability, divided by 0.5 mg per vial.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "Formula for Fab vials from a steady-state serum level?",
+  "back": "Level in ng/mL times weight in kg, divided by 100.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "Empiric Fab dose for acute adult digoxin poisoning versus chronic?",
+  "back": "About 10 vials for acute poisoning and 3 to 6 vials for chronic toxicity.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "Which ingestion amounts predict severe digoxin poisoning?",
+  "back": "More than 10 mg in an adult or more than 4 mg in a child.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "Name rhythms strongly suggestive of digoxin toxicity.",
+  "back": "Bidirectional ventricular tachycardia, atrial tachycardia with block, and regularized atrial fibrillation from complete heart block.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "Is intravenous calcium safe in digoxin-related hyperkalemia?",
+  "back": "Yes. The stone heart concern is not supported by modern evidence.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "Why avoid transvenous pacing and high-energy cardioversion in digoxin toxicity?",
+  "back": "The irritable digitalized myocardium may develop refractory ventricular fibrillation; if needed, cardiovert at 10 to 25 joules.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "Which drugs raise digoxin levels?",
+  "back": "Amiodarone, verapamil, quinidine, clarithromycin, erythromycin, itraconazole, propafenone and dronedarone.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "How does Fab affect measured digoxin levels?",
+  "back": "The total level rises because bound complexes are detected, so total levels after Fab cannot guide dosing.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 16,
+  "front": "What is the first treatment for mad honey poisoning?",
+  "back": "Atropine 0.5 to 1 mg IV with fluids; grayanotoxin holds sodium channels open and causes vagal bradycardia.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "What is the 4F-PCC dose for warfarin reversal by INR?",
+  "back": "25 units/kg for INR 2 to under 4, 35 units/kg for 4 to 6, 50 units/kg above 6, with weight capped at 100 kg.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "Which vitamin K dose is used for life-threatening warfarin bleeding?",
+  "back": "10 mg IV by slow infusion, given with PCC because PCC effect is temporary.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "What reverses dabigatran?",
+  "back": "Idarucizumab 5 g IV, given as two 2.5 g infusions no more than 15 minutes apart.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "Is dabigatran dialyzable?",
+  "back": "Yes. It has low protein binding, and 2 to 4 hours of hemodialysis removes about 60 percent.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "Are factor Xa inhibitors removed by dialysis?",
+  "back": "No. Apixaban and rivaroxaban are over 85 percent protein bound, and edoxaban, although only about 55 percent bound, is poorly removed by hemodialysis.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "What is the usual reversal for Xa inhibitor bleeding when andexanet is unavailable?",
+  "back": "Four-factor PCC, commonly 2,000 units fixed or 25 to 50 units/kg.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "What defines life-threatening anticoagulant bleeding?",
+  "back": "Intracranial, spinal, pericardial, airway, retroperitoneal or intraocular bleeding, or instability or a hemoglobin drop of 2 g/dL or more.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "Protamine dose for heparin?",
+  "back": "About 1 mg per 100 units of heparin given in the preceding 2 to 3 hours, maximum 50 mg, infused slowly.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "Protamine dose for enoxaparin given within 8 hours?",
+  "back": "1 mg per 1 mg of enoxaparin; 0.5 mg per 1 mg if given 8 to 12 hours earlier.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "Why are superwarfarins long acting?",
+  "back": "Brodifacoum and similar agents are highly lipid soluble with half-lives of weeks to months, so vitamin K1 is needed for months.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "How should a nonbleeding INR of 4.5 to 10 on warfarin be managed?",
+  "back": "Hold one or two doses and recheck the INR early; do not give vitamin K routinely, but consider a low oral dose if bleeding risk is high. Avoid PCC or plasma.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "Does platelet transfusion help antiplatelet-associated intracranial hemorrhage?",
+  "back": "Routine transfusion is not recommended; in patients not undergoing surgery, the PATCH trial found worse outcomes. Transfusion may still be considered when neurosurgery is planned.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "What test best excludes a clinically relevant dabigatran level?",
+  "back": "A normal thrombin time.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "Which tests are most useful for factor Xa inhibitors?",
+  "back": "A drug-calibrated chromogenic anti-factor Xa level; PT and aPTT are insensitive.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 17,
+  "front": "What clue suggests brodifacoum in a young patient with unexplained coagulopathy?",
+  "back": "Recent synthetic cannabinoid use, since contaminated products caused bleeding clusters.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "First treatment for symptomatic hypoglycemia in an adult who cannot swallow?",
+  "back": "25 g of dextrose (50 mL of D50) IV, followed by a continuous dextrose infusion.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "Pediatric dextrose dose for hypoglycemia?",
+  "back": "2 to 5 mL/kg of 10 percent dextrose.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "Antidote for sulfonylurea hypoglycemia that recurs after dextrose?",
+  "back": "Octreotide 50 mcg SC or IV every 6 to 12 hours in adults; 1 mcg/kg in children.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "Why is glucagon unreliable in sulfonylurea overdose?",
+  "back": "It stimulates further insulin release from beta cells; it also fails in starved or alcohol-intoxicated patients.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "Insulin and C-peptide pattern in exogenous insulin administration?",
+  "back": "High insulin with a suppressed C-peptide.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "Insulin and C-peptide pattern in sulfonylurea ingestion?",
+  "back": "High insulin with a high C-peptide, with a positive sulfonylurea screen.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "What electrolyte shifts accompany large insulin overdose?",
+  "back": "Hypokalemia, hypophosphatemia and hypomagnesemia.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "What is the minimum observation after a pediatric sulfonylurea ingestion?",
+  "back": "At least 8 hours for immediate release and 24 hours for extended release.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "EXTRIP hemodialysis triggers in metformin poisoning?",
+  "back": "Lactate above 20 mmol/L, pH 7.0 or below, shock, or failure of standard therapy.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "What is the presentation of SGLT2 inhibitor ketoacidosis?",
+  "back": "Anion gap acidosis with high beta-hydroxybutyrate and normal or modestly raised glucose; treat with insulin plus dextrose.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "What toxicity pattern follows GLP-1 agonist overdose?",
+  "back": "Severe nausea, vomiting, dehydration and hypokalemia, lasting days with weekly agents; treat supportively.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "Why is levothyroxine toxicity delayed?",
+  "back": "Long half-life of 6 to 7 days and conversion to T3 delay symptoms until 2 to 5 days after ingestion.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "Treatment of adrenergic symptoms from thyroid hormone overdose?",
+  "back": "Propranolol, which also blocks peripheral conversion of T4 to T3.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "What drug interactions provoke sulfonylurea hypoglycemia?",
+  "back": "Trimethoprim-sulfamethoxazole, fluoroquinolones, fluconazole, warfarin, clarithromycin and alcohol.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 18,
+  "front": "Why are concentrated U-500 insulin errors dangerous?",
+  "back": "It is five times as strong as U-100 and acts for up to 24 hours, so misread syringes cause large, prolonged overdoses.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 19,
+  "front": "Which toxidrome features separate sympathomimetic from anticholinergic?",
+  "back": "Sympathomimetic patients are diaphoretic with active bowel sounds; anticholinergic patients have dry skin and reduced bowel sounds.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "First-line drug class for stimulant agitation, hypertension and chest pain?",
+  "back": "Benzodiazepines, such as diazepam 5 to 10 mg IV or lorazepam 2 to 4 mg IV, repeated and titrated.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "Why do antipyretics fail in stimulant hyperthermia?",
+  "back": "Heat comes from muscle activity and failed heat loss, not a raised hypothalamic set point; use active cooling.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "Management of cocaine-associated wide QRS?",
+  "back": "Sodium bicarbonate 1 to 2 mEq/kg boluses until the QRS narrows below 100 ms.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "Why is cocaethylene dangerous?",
+  "back": "It forms when cocaine and alcohol combine, has a longer half-life and greater cardiotoxicity.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "Second-line drug for persistent cocaine chest pain after benzodiazepines and nitroglycerin?",
+  "back": "Phentolamine 1 to 5 mg IV.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "Why were beta blockers avoided in acute cocaine toxicity?",
+  "back": "Concern about unopposed alpha stimulation causing worse hypertension and vasospasm.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "Preferred reperfusion for cocaine-associated STEMI?",
+  "back": "Percutaneous coronary intervention rather than thrombolysis.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "Main life-threatening complication of MDMA besides hyperthermia?",
+  "back": "Hyponatremia from inappropriate ADH release and water intake; treat seizures with 3 percent saline boluses.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "Treatment of serotonin syndrome?",
+  "back": "Stop serotonergic drugs, give benzodiazepines and cooling, add cyproheptadine 12 mg then 2 mg every 2 hours.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "What distinctive hemodynamic pattern marks severe caffeine toxicity?",
+  "back": "Tachycardia with hypotension and hypokalemia from beta-2 stimulation; treat with esmolol or propranolol.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "When is hemodialysis used in caffeine poisoning?",
+  "back": "Refractory seizures, dysrhythmia or hypotension, or serum levels above about 80 to 100 mg/L.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "What adulterant risk applies to street stimulants?",
+  "back": "Fentanyl contamination, so keep naloxone available for unexpected sedation and respiratory depression.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "Fluid goal in stimulant-associated rhabdomyolysis?",
+  "back": "Isotonic crystalloid to maintain brisk urine output, with monitoring of potassium and calcium.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 19,
+  "front": "Preferred paralytic for intubation with suspected rhabdomyolysis?",
+  "back": "A nondepolarizing agent such as rocuronium, avoiding succinylcholine because of hyperkalemia risk.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "Why are cannabis edibles dangerous?",
+  "back": "Onset is delayed 30 minutes to 2 hours and effects last 6 to 12 hours, causing repeat dosing and severe sedation in children.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "Treatment of cannabinoid hyperemesis syndrome?",
+  "back": "Topical capsaicin or haloperidol or droperidol, with fluids and electrolytes; cessation of cannabis is curative.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "What hallmark behavior suggests cannabinoid hyperemesis?",
+  "back": "Cyclic vomiting relieved by hot showers or baths in a daily cannabis user.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "What was the cause of the 2019 EVALI outbreak?",
+  "back": "Vitamin E acetate in THC vaping cartridges was most strongly linked.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "What contaminant caused bleeding outbreaks with synthetic cannabinoids?",
+  "back": "Brodifacoum, requiring prolonged high-dose vitamin K1.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "Why can blotter sold as LSD be dangerous?",
+  "back": "It may contain NBOMe compounds causing severe agitation, seizures and hyperthermia.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "What is the classic exam triad of PCP intoxication?",
+  "back": "Nystagmus, hypertension and agitation with apparent insensitivity to pain.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "What are the effects of chronic ketamine use?",
+  "back": "Ketamine uropathy with cystitis, hematuria and bladder contraction, plus biliary dilation.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "Why do nitazenes complicate overdose care?",
+  "back": "They can be more potent than fentanyl, need repeated or higher naloxone doses, and are missed by fentanyl test strips.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "Does naloxone reverse xylazine?",
+  "back": "No. Xylazine is an alpha-2 agonist, so give supportive care and atropine for bradycardia; naloxone still treats coexisting fentanyl.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "What is medetomidine withdrawal?",
+  "back": "A syndrome of hypertension, tachycardia, agitation, vomiting and sweating after abrupt loss of the alpha-2 agonist adulterant medetomidine; treat with dexmedetomidine or clonidine.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "Is flumazenil routine for designer benzodiazepine overdose?",
+  "back": "No. It can precipitate seizures in dependent patients and mixed overdoses.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "How does chronic nitrous oxide misuse harm the nervous system?",
+  "back": "It inactivates vitamin B12, causing myeloneuropathy with raised methylmalonic acid and homocysteine.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "Treatment of nitrite inhalant methemoglobinemia?",
+  "back": "Methylene blue 1 to 2 mg/kg IV when symptomatic, with chocolate-brown blood and oxygen-resistant cyanosis.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 20,
+  "front": "What is the risk of ayahuasca with antidepressants?",
+  "back": "Beta-carboline MAO inhibition plus DMT can cause serotonin syndrome and hypertensive crisis.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 21,
+  "front": "Why must fomepizole start on suspicion of methanol or ethylene glycol poisoning?",
+  "back": "It blocks alcohol dehydrogenase before toxic acids form; harm is delayed and the cost of a few extra doses is small.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "Fomepizole dosing regimen?",
+  "back": "15 mg/kg load, then 10 mg/kg every 12 hours for 4 doses, then 15 mg/kg every 12 hours; every 4 hours during dialysis.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "How is the osmolal gap calculated?",
+  "back": "Measured osmolality minus calculated osmolality (2 times Na plus glucose/18 plus BUN/2.8 plus ethanol/4.6).",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "Why can a late presenter have a normal osmolal gap?",
+  "back": "The parent alcohol has already been metabolized to acids, leaving a high anion gap acidosis.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "What are classic methanol findings?",
+  "back": "Visual blurring or snowfield vision, optic disc hyperemia, anion gap acidosis and putaminal necrosis.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "What are classic ethylene glycol findings?",
+  "back": "Calcium oxalate crystalluria, hypocalcemia, kidney injury and an osmolal gap with an anion gap acidosis.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "Adjunct vitamin therapy for methanol?",
+  "back": "Folic acid 50 mg IV every 4 hours (or folinic acid) to speed formate metabolism.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "Adjunct vitamins for ethylene glycol?",
+  "back": "Pyridoxine 50 mg IV and thiamine 100 mg IV every 6 hours.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "When is hemodialysis indicated in methanol poisoning?",
+  "back": "Coma, seizures, visual deficits, pH 7.15 or less, persistent acidosis, anion gap above 24, or methanol above 70 mg/dL with fomepizole.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "When is hemodialysis indicated in ethylene glycol poisoning?",
+  "back": "Coma, seizures, kidney injury, glycolate above 12 mmol/L or anion gap above 27; suggested above 310 mg/dL on fomepizole.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "What does isopropanol cause?",
+  "back": "Deep sedation, gastritis and ketosis from acetone without an anion gap acidosis; treat supportively.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "Target ethanol level when ethanol is used as an antidote?",
+  "back": "100 to 150 mg/dL, after a load of 0.6 to 0.8 g/kg.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "What causes propylene glycol toxicity in the intensive care unit?",
+  "back": "Prolonged high-dose lorazepam infusion, producing lactic acidosis with an osmolal gap.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "What disaster led to the 1938 Food, Drug and Cosmetic Act?",
+  "back": "Elixir sulfanilamide made with diethylene glycol killed more than 100 people in 1937.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 21,
+  "front": "Why are lactate readings misleading in ethylene glycol poisoning?",
+  "back": "Glycolate can cross-react on some blood gas analyzers, falsely raising lactate.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "How much higher is carbon monoxide affinity for hemoglobin than oxygen affinity?",
+  "back": "More than 200 times higher.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Which test diagnoses carbon monoxide poisoning when standard pulse oximetry reads normal?",
+  "back": "Co-oximetry measuring carboxyhemoglobin on venous or arterial blood.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Why is PaO2 normal in carbon monoxide poisoning?",
+  "back": "It measures dissolved oxygen, not oxygen carried by hemoglobin.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "COHb half-life on room air?",
+  "back": "About 4 to 6 hours.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "COHb half-life on 100 percent oxygen versus hyperbaric oxygen?",
+  "back": "About 60 to 90 minutes versus about 20 to 30 minutes.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Pregnancy threshold for considering hyperbaric oxygen in CO poisoning?",
+  "back": "COHb above about 15 to 20 percent or signs of fetal distress.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Delayed neurologic sequelae after CO typically appear when?",
+  "back": "About 2 to 40 days after apparent recovery.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Which solvent is metabolized to carbon monoxide?",
+  "back": "Methylene chloride.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Cyanide blocks which mitochondrial enzyme?",
+  "back": "Cytochrome c oxidase, complex IV, by binding ferric iron.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Lactate level suggesting cyanide toxicity in smoke inhalation?",
+  "back": "About 8 mmol per liter or higher.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Adult hydroxocobalamin dose?",
+  "back": "5 g IV over 15 minutes; a second 5 g may be given.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Pediatric hydroxocobalamin dose?",
+  "back": "70 mg per kg, up to 5 g.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Why avoid sodium nitrite in smoke inhalation?",
+  "back": "Methemoglobinemia further reduces oxygen delivery when COHb is raised.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Sodium thiosulfate adult dose for cyanide?",
+  "back": "12.5 g IV (50 mL of 25 percent solution).",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 22,
+  "front": "Concentration of H2S considered immediately dangerous, and what happens to smell?",
+  "back": "100 ppm; smell is rapidly extinguished around this level.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Elemental iron percentage in ferrous sulfate, gluconate and fumarate?",
+  "back": "About 20, 12 and 33 percent.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Elemental iron dose range that can cause serious toxicity?",
+  "back": "More than 60 mg per kg; above about 120 mg per kg may be lethal.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Serum iron at 4 to 6 hours indicating significant toxicity risk?",
+  "back": "Above about 500 mcg per dL.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Does activated charcoal adsorb iron?",
+  "back": "No.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Decontamination for a large iron tablet burden on radiograph?",
+  "back": "Whole bowel irrigation with polyethylene glycol electrolyte solution.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Usual deferoxamine infusion rate and main infusion hazard?",
+  "back": "15 mg per kg per hour; hypotension with rapid infusion.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Infection associated with deferoxamine therapy?",
+  "back": "Yersinia enterocolitica.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Blood lead level for chelation in children?",
+  "back": "45 mcg per dL or higher.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Treatment of lead encephalopathy, in order?",
+  "back": "Dimercaprol first, then calcium EDTA 4 hours later.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Succimer dose for childhood lead poisoning?",
+  "back": "10 mg per kg every 8 hours for 5 days, then every 12 hours for 14 days.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Which edetate salt must never be substituted for calcium EDTA?",
+  "back": "Edetate disodium, which causes fatal hypocalcemia.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Antidote for thallium poisoning?",
+  "back": "Oral Prussian blue, commonly 3 g three times daily in adults.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Why avoid dimercaprol in methylmercury poisoning?",
+  "back": "It can increase brain mercury.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Metal fume fever source and course?",
+  "back": "Zinc oxide from welding galvanized steel; resolves in 1 to 2 days.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 23,
+  "front": "Which allergy contraindicates dimercaprol (BAL)?",
+  "back": "Peanut allergy, since it is formulated in peanut oil.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "Mechanism of organophosphorus and carbamate toxicity?",
+  "back": "Acetylcholinesterase inhibition with acetylcholine excess.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "The three killer signs of cholinergic poisoning?",
+  "back": "Bronchorrhea, bronchospasm and bradycardia.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "Starting atropine dose for adult OP poisoning, and titration?",
+  "back": "1 to 3 mg IV; double every 5 minutes until lungs clear.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "End points for atropinization?",
+  "back": "Clear lungs, adequate oxygenation, heart rate above about 80, systolic above 80, dry axillae.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "What is enzyme aging, and which nerve agent ages fastest?",
+  "back": "Loss of an alkyl group preventing oxime reactivation; soman, within minutes.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "Which paralytic should be avoided in cholinesterase poisoning?",
+  "back": "Succinylcholine.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "Typical US adult pralidoxime loading dose?",
+  "back": "1 to 2 g IV over 15 to 30 minutes.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "Timing and features of the intermediate syndrome?",
+  "back": "24 to 96 hours; neck flexor, proximal, cranial nerve and respiratory weakness.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "Delayed neuropathy after OP exposure appears when?",
+  "back": "About 1 to 3 weeks later with distal symptoms.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "Which herbicide requires restricted oxygen?",
+  "back": "Paraquat.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "Rodenticide class with coagulopathy lasting weeks to months?",
+  "back": "Superwarfarins such as brodifacoum.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "When to repeat INR after superwarfarin ingestion?",
+  "back": "48 to 72 hours.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "Toxic gas released by metal phosphides?",
+  "back": "Phosphine.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "Field autoinjector contents for nerve agents?",
+  "back": "Commonly atropine 2.1 mg with pralidoxime 600 mg; midazolam 10 mg separately.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 24,
+  "front": "First-line seizure treatment for nerve agent poisoning?",
+  "back": "Benzodiazepines such as midazolam.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Type of necrosis from alkali versus acid?",
+  "back": "Alkali liquefaction; acid coagulation.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Timing of endoscopy after caustic ingestion?",
+  "back": "Within about 12 to 24 hours.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Zargar grade 2b means?",
+  "back": "Deep or circumferential ulcers.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Name 3 actions to avoid after caustic ingestion.",
+  "back": "Induced vomiting, neutralization, activated charcoal (also blind nasogastric tube).",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Why is an esophageal button battery an emergency?",
+  "back": "Hydroxide generation can cause necrosis within 2 hours.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Bridge therapy for an esophageal battery in a child over 12 months?",
+  "back": "Honey 10 mL every 10 minutes, up to 6 doses, without delaying removal.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "First-line topical treatment for hydrofluoric acid burn?",
+  "back": "Calcium gluconate 2.5 percent gel until pain resolves.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Electrolyte problems from systemic HF toxicity?",
+  "back": "Hypocalcemia, hypomagnesemia and hyperkalemia.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Observation for asymptomatic hydrocarbon aspiration risk?",
+  "back": "About 6 hours with chest radiograph.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Preferred antiarrhythmic approach for solvent-sensitized myocardium?",
+  "back": "Beta blocker; avoid epinephrine when possible.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Gas released by mixing bleach with acid?",
+  "back": "Chlorine.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Gas released by mixing bleach with ammonia?",
+  "back": "Chloramine.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Metabolite of methylene chloride?",
+  "back": "Carbon monoxide.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Electrolyte and acid-base picture of toluene misuse?",
+  "back": "Hypokalemia with normal anion gap distal renal tubular acidosis.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 25,
+  "front": "Danger of 35 percent hydrogen peroxide ingestion?",
+  "back": "Oxygen gas embolism; consider hyperbaric oxygen.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "First aid for North American pit viper bite?",
+  "back": "Remove rings, immobilize, keep calm, transport; no tourniquet, cutting, suction or ice.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Initial Fab antivenom dose for crotalid envenomation?",
+  "back": "4 to 6 vials, repeated until initial control.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Pediatric antivenom vial number versus adult?",
+  "back": "Same number; adjust fluid volume.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Why recheck labs after Fab antivenom discharge?",
+  "back": "Recurrence of swelling or coagulopathy can occur days later.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Coral snake neurotoxicity onset can be delayed how long?",
+  "back": "Up to 12 to 24 hours.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Black widow envenomation features?",
+  "back": "Severe muscle cramps, rigid abdomen, hypertension, diaphoresis.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Brown recluse systemic syndrome features?",
+  "back": "Fever, hemolysis, jaundice and kidney injury.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Bark scorpion neurotoxicity signs in children?",
+  "back": "Opsoclonus, thrashing, hypersalivation, respiratory compromise.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Scombroid cause and treatment?",
+  "back": "Histamine from spoiled fish; H1 and H2 antihistamines.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Distinctive ciguatera symptom?",
+  "back": "Temperature reversal or cold-induced burning dysesthesia.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Stingray wound analgesia?",
+  "back": "Hot water immersion around 40 to 45 degrees Celsius for 30 to 90 minutes.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Antidote for gyromitrin seizures?",
+  "back": "Pyridoxine 70 mg per kg IV, up to 5 g, plus benzodiazepines.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Toxin of Amanita phalloides and target?",
+  "back": "Amatoxin; inhibits RNA polymerase II.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Mushroom toxin causing delayed kidney failure days to 2 weeks later?",
+  "back": "Orellanine in Cortinarius species.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 26,
+  "front": "Antidote for serious toxicity from oleander or foxglove?",
+  "back": "Digoxin-specific antibody fragments.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 27,
+  "front": "Why do toddlers become hypoglycemic faster than adults?",
+  "back": "Large brain relative to body size uses glucose quickly, and liver glycogen stores are small.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "PALS hypotension threshold, age 1 to 10 years",
+  "back": "Systolic pressure below 70 mm Hg plus twice the age in years.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "PALS hypotension threshold in term newborns and infants 1 to 12 months",
+  "back": "Below 60 mm Hg in term newborns; below 70 mm Hg in infants.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Cause of gray baby syndrome",
+  "back": "Chloramphenicol in newborns with immature glucuronidation: vomiting, pallor, gray color, circulatory collapse.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Why is codeine contraindicated under age 12?",
+  "back": "Ultrarapid CYP2D6 metabolizers convert it quickly to morphine and can stop breathing.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Pediatric dextrose dose for symptomatic hypoglycemia",
+  "back": "0.5 g/kg, which is 5 mL/kg of 10 percent dextrose.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Pediatric octreotide dose for sulfonylurea poisoning",
+  "back": "1 to 1.5 mcg/kg SC or IV, up to 50 mcg, every 6 hours.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Naloxone reversal dose for a child who is not opioid dependent",
+  "back": "0.1 mg/kg, up to 2 mg per dose; repeat as needed and watch for recurrence.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "First-line pediatric seizure doses for toxin-induced seizures",
+  "back": "Lorazepam 0.1 mg/kg IV (max 4 mg) or midazolam 0.2 mg/kg IM (max 10 mg).",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Why is diphenoxylate with atropine dangerous in toddlers?",
+  "back": "Opioid respiratory depression can be delayed many hours; observe about 24 hours.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Benzonatate toxicity in a young child",
+  "back": "Sodium channel blocking local anesthetic; 1 or 2 capsules can cause seizures, arrhythmia and death.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Camphor ingestion: main danger and treatment",
+  "back": "Abrupt seizures; benzodiazepines and airway support, no antidote.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Salicylate content of oil of wintergreen",
+  "back": "1 teaspoon (5 mL) equals roughly 7 g of aspirin.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Edible cannabis poisoning in a toddler",
+  "back": "Marked sleepiness, ataxia, low tone, tachycardia, sometimes seizures or coma; supportive care.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Danger of 2 or more swallowed high-powered magnets",
+  "back": "Attraction across bowel loops causing necrosis, perforation or fistula; 2-view films and early consults.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 27,
+  "front": "Response to suspected inflicted poisoning",
+  "back": "Protect the child, save early specimens with chain of custody, confirmatory testing, mandated report.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Which simple rule guides poisoning care in pregnancy?",
+  "back": "Treating the mother treats the fetus: give indicated antidotes and resuscitation without delay.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Normal PaCO2 in pregnancy?",
+  "back": "About 27 to 32 mm Hg, so 40 mm Hg can signal hypoventilation.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "How do blood volume and cardiac output change in pregnancy?",
+  "back": "Blood volume rises about 40 to 50 percent and cardiac output about 30 to 50 percent.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Which drug features favor placental transfer?",
+  "back": "Small size, fat solubility, low protein binding and no electrical charge.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "When after conception are structural birth defects most likely to arise?",
+  "back": "During organ formation, about week 3 through week 8.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "At what gestation should aortocaval compression be relieved?",
+  "back": "About 20 weeks, when the uterus reaches the umbilicus.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Target time for resuscitative delivery in maternal cardiac arrest?",
+  "back": "Complete delivery by about 5 minutes if circulation has not returned.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "NAC dosing in pregnancy with acetaminophen poisoning?",
+  "back": "Usual weight-based course, at least 300 mg per kg IV over 20 to 24 hours.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Early sign of magnesium toxicity?",
+  "back": "Loss of the patellar reflex, typically at about 7 to 10 mEq per liter.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Antidote for magnesium-induced respiratory depression?",
+  "back": "Calcium gluconate 1 g IV over about 3 minutes, with infusion stopped and ventilation supported.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Seizure after 20 weeks of pregnancy should be treated as what?",
+  "back": "Eclampsia until proven otherwise: magnesium sulfate 4 to 6 g IV load.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Cockcroft-Gault formula for creatinine clearance?",
+  "back": "(140 minus age) x weight kg / (72 x serum creatinine), x 0.85 for women.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Why can a normal creatinine mislead in frail older adults?",
+  "back": "Low muscle mass lowers creatinine production, hiding reduced kidney clearance.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Two features required by the Confusion Assessment Method besides one of disorganized thinking or altered consciousness?",
+  "back": "Acute or fluctuating change, and inattention.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Which list identifies often-inappropriate medicines in older adults?",
+  "back": "The American Geriatrics Society Beers Criteria.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 28,
+  "front": "Treatment for recurrent sulfonylurea hypoglycemia in an older adult?",
+  "back": "Dextrose, octreotide 50 mcg SC or IV, commonly every 6 hours, and admission.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 29,
+  "front": "Antidote for isoniazid-induced seizures?",
+  "back": "Pyridoxine (vitamin B6), given with a benzodiazepine.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Pyridoxine dose for a known isoniazid ingestion?",
+  "back": "1 gram intravenously for each gram of isoniazid ingested.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Pyridoxine dose for an unknown isoniazid amount?",
+  "back": "5 grams in adults; 70 mg/kg up to 5 grams in children.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Classic triad of acute isoniazid poisoning?",
+  "back": "Refractory seizures, severe metabolic acidosis and coma.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "How does isoniazid cause seizures?",
+  "back": "It depletes active pyridoxine, so glutamate cannot be converted to GABA.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Observation for a symptom-free possible isoniazid ingestion?",
+  "back": "About 6 hours.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Which antibiotic classically causes encephalopathy in kidney injury?",
+  "back": "Cefepime, including nonconvulsive status epilepticus; obtain an EEG.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Which antibiotics sharply lower valproate concentrations?",
+  "back": "Carbapenems such as meropenem.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "ECG and electrolyte effects of chloroquine poisoning?",
+  "back": "QRS and QT prolongation, hypotension and hypokalemia.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Treatment bundle for severe chloroquine poisoning?",
+  "back": "Early intubation, epinephrine infusion, high-dose diazepam and cautious potassium replacement.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Why replace potassium cautiously in chloroquine poisoning?",
+  "back": "Potassium shifts into cells and returns later, causing rebound hyperkalemia.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Endocrine effect of quinine and its treatment?",
+  "back": "Insulin-mediated hypoglycemia; give dextrose and octreotide.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Methylene blue dose for dapsone methemoglobinemia?",
+  "back": "1 to 2 mg/kg IV over 5 minutes; repeat as needed with serial levels.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Which enzyme deficiency makes methylene blue hazardous?",
+  "back": "Glucose-6-phosphate dehydrogenase (G6PD) deficiency.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Characteristic toxicity of ethambutol?",
+  "back": "Optic neuropathy with reduced acuity and red-green color loss.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 29,
+  "front": "Effect of trimethoprim on potassium?",
+  "back": "Amiloride-like block in the distal nephron causing hyperkalemia.",
+  "domain": "substances"
+ },
+ {
+  "chapter": 30,
+  "front": "What cellular target does colchicine bind?",
+  "back": "Tubulin, preventing microtubule assembly and arresting dividing cells in metaphase.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "What colchicine dose per kilogram usually causes only gastrointestinal illness?",
+  "back": "Less than 0.5 mg/kg.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "What colchicine dose range causes marrow aplasia and substantial risk of death?",
+  "back": "About 0.5 mg/kg to 0.8 mg/kg.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "What colchicine dose is usually fatal with cardiovascular collapse?",
+  "back": "Above about 0.8 mg/kg.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "When does the multiple organ phase of colchicine poisoning occur?",
+  "back": "About 24 to 72 hours after ingestion.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "Does hemodialysis remove colchicine effectively?",
+  "back": "No. Its volume of distribution is very large, about 5 to 8 L/kg, so little remains in blood.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "Which drugs raise colchicine levels by blocking CYP3A4 or P-glycoprotein?",
+  "back": "Clarithromycin, azole antifungals, ritonavir, diltiazem, verapamil and cyclosporine.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "What treatment is given for colchicine-induced neutropenia?",
+  "back": "Filgrastim 5 micrograms/kg/day subcutaneously, plus neutropenic precautions and prompt antibiotics for fever.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "What is the classic fatal error with oral methotrexate for arthritis?",
+  "back": "Taking it daily instead of once weekly.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "Which enzyme does methotrexate inhibit?",
+  "back": "Dihydrofolate reductase, blocking thymidine and purine synthesis.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "What is the first-line rescue for methotrexate toxicity?",
+  "back": "Leucovorin (folinic acid), started early at a dose at least equal to the methotrexate taken.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "When is glucarpidase indicated?",
+  "back": "Plasma methotrexate above 1 micromol/L with delayed clearance from kidney impairment.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "What is the glucarpidase dose and the leucovorin rule around it?",
+  "back": "50 units/kg IV over 5 minutes; withhold leucovorin for 2 hours before and after.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "Why must urine be alkalinized during high-dose methotrexate?",
+  "back": "Methotrexate and its metabolite are poorly soluble in acid urine and form crystals; keep urine pH at 7 or above.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "What is the specific rescue for fluorouracil or capecitabine toxicity?",
+  "back": "Uridine triacetate 10 g orally every 6 hours for 20 doses, started within 96 hours.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 30,
+  "front": "Which antidote rescues host cells after methotrexate toxicity?",
+  "back": "Leucovorin (folinic acid), which bypasses the blocked enzyme dihydrofolate reductase.",
+  "domain": "cardiovascular_metabolic"
+ },
+ {
+  "chapter": 31,
+  "front": "Which gas property best predicts the level of respiratory irritant injury?",
+  "back": "Water solubility: highly soluble gases injure the upper airway; poorly soluble gases reach the alveoli and act late.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "Name four highly water-soluble irritant gases.",
+  "back": "Ammonia, hydrogen chloride, sulfur dioxide and formaldehyde.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "What type of necrosis does ammonia cause?",
+  "back": "Liquefaction necrosis from alkaline ammonium hydroxide, with deep penetration.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "Which gases are released when bleach is mixed with acid or with ammonia?",
+  "back": "Acid releases chlorine; ammonia releases chloramine.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "Common nebulized bicarbonate preparation after chlorine exposure?",
+  "back": "4 mL of 4.2 percent solution (2 mL of 8.4 percent plus 2 mL saline); limited evidence.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "How long should an asymptomatic patient with credible phosgene exposure be observed?",
+  "back": "24 hours, at rest, with serial examinations.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "What is silo filler disease?",
+  "back": "Lung injury from nitrogen dioxide released by fermenting silage, greatest risk in about the first 10 days after filling.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "What late lung complication follows nitrogen dioxide, and when?",
+  "back": "Bronchiolitis obliterans, about 2 to 6 weeks after apparent recovery.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "Oxygen fraction defined as oxygen deficient in US workplaces?",
+  "back": "Below 19.5 percent.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "Key hazards of phosphine from metal phosphides?",
+  "back": "Pulmonary edema, myocardial depression, dysrhythmia and refractory shock; no specific antidote; vomitus can off-gas.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "Onset and course of metal fume fever?",
+  "back": "Flu-like illness 4 to 10 hours after zinc oxide fume, settling within 24 to 48 hours.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "Which metal fume mimics metal fume fever but causes severe pneumonitis?",
+  "back": "Cadmium, from cadmium alloys or silver solder.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "Three injury mechanisms in smoke inhalation?",
+  "back": "Thermal airway burn, chemical and particle injury of the airways and lungs, and systemic asphyxiants.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "Minimum preferred adult tube size after smoke inhalation, and should it be cut?",
+  "back": "At least 7.5 mm internal diameter; do not cut it because facial swelling can draw it inward.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "Should sodium nitrite be given to a smoke inhalation victim?",
+  "back": "No; induced methemoglobin further reduces oxygen carriage. Use hydroxocobalamin.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 31,
+  "front": "Define reactive airways dysfunction syndrome.",
+  "back": "Asthma-like illness starting within 24 hours of one high-level irritant exposure, persisting at least 3 months, without prior lung disease.",
+  "domain": "environmental"
+ },
+ {
+  "chapter": 32,
+  "front": "What defines a medication error?",
+  "back": "A preventable event that may cause or lead to inappropriate medication use or harm while the drug is controlled by a clinician, patient or consumer.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Adverse drug event versus medication error",
+  "back": "An adverse drug event is harm from a medicine; it can occur with or without an error.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "What is a near miss?",
+  "back": "An error intercepted before it reaches the patient; report it because it reveals a system weakness.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "First steps after discovering an infusion error",
+  "back": "Stop the infusion, assess the patient, check vital signs and glucose, keep access, and preserve the bag and pump.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Slip versus mistake",
+  "back": "A slip is a correct plan executed wrongly; a mistake is a wrong plan executed as intended.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Dose effect of entering pounds as kilograms",
+  "back": "The weight-based dose becomes about 2.2 times too large.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Concentration of U-500 regular insulin",
+  "back": "500 units/mL, 5 times the strength of U-100.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Correct notation for half a milligram and five milligrams",
+  "back": "Write 0.5 mg with a leading zero and 5 mg without a trailing zero.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Strongest type of error prevention",
+  "back": "Forcing functions, such as enteral syringes that cannot connect to intravenous lines; education is among the weakest.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "NCC MERP Category B versus Category D",
+  "back": "B: error did not reach the patient. D: reached the patient, no harm, but required monitoring or intervention.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Joint Commission time limit for sentinel event analysis and action plan",
+  "back": "Within 45 business days.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Just culture response to at-risk behavior",
+  "back": "Coaching; human error calls for consolation and system repair, reckless behavior may warrant discipline.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Four abilities that make up decision-making capacity",
+  "back": "Understanding, appreciation, reasoning and expressing a consistent choice.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Does HIPAA require written authorization to discuss a case with a poison center?",
+  "back": "No; sharing information for treatment is permitted.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Threshold for reporting child abuse",
+  "back": "Reasonable suspicion; proof is not required, and every state requires clinicians to report.",
+  "domain": "foundations"
+ },
+ {
+  "chapter": 32,
+  "front": "Federal 3-day rule for buprenorphine from the emergency department",
+  "back": "An emergency department may dispense up to a 3-day supply at one time for opioid use disorder.",
+  "domain": "foundations"
+ }
+]
